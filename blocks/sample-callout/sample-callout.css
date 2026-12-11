@@ -1,0 +1,33 @@
+.sample-callout {
+  display: grid;
+  gap: 24px;
+  padding: 32px;
+  border: 1px solid var(--light-color);
+  border-radius: 12px;
+  background: var(--light-color);
+}
+
+.sample-callout > div {
+  display: grid;
+  gap: 24px;
+}
+
+.sample-callout-content h2 {
+  margin-top: 0;
+}
+
+.sample-callout-content p:last-child,
+.sample-callout-action p {
+  margin-bottom: 0;
+}
+
+.sample-callout-action {
+  align-self: center;
+}
+
+@media (width >= 600px) {
+  .sample-callout > div {
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+  }
+}

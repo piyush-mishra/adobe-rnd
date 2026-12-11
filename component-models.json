@@ -214,5 +214,24 @@
         "valueType": "string"
       }
     ]
+  },
+  {
+    "id": "sample-callout",
+    "fields": [
+      {
+        "component": "richtext",
+        "name": "content",
+        "value": "",
+        "label": "Content",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "action",
+        "value": "",
+        "label": "Button Text",
+        "valueType": "string"
+      }
+    ]
   }
 ]
