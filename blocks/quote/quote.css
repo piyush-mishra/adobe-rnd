@@ -1,0 +1,41 @@
+.quote > figure {
+  margin: 0;
+  padding: 28px 24px;
+  border-inline-start: 4px solid var(--link-color);
+  background-color: var(--light-color);
+}
+
+.quote blockquote {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-m);
+  font-style: italic;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.quote figcaption {
+  margin-top: 16px;
+  color: var(--dark-color);
+  font-size: var(--body-font-size-s);
+  overflow-wrap: anywhere;
+}
+
+.quote figcaption p {
+  margin: 0;
+}
+
+.quote blockquote p:first-child {
+  margin-top: 0;
+}
+
+.quote blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+@media (width >= 900px) {
+  .quote > figure {
+    padding: 40px 48px;
+  }
+}

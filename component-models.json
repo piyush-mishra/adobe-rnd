@@ -214,5 +214,25 @@
         "valueType": "string"
       }
     ]
+  },
+  {
+    "id": "quote",
+    "fields": [
+      {
+        "component": "richtext",
+        "name": "text",
+        "value": "",
+        "label": "Quote",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "attribution",
+        "value": "",
+        "label": "Attribution",
+        "valueType": "string",
+        "description": "Optional name or source of the quote."
+      }
+    ]
   }
 ]

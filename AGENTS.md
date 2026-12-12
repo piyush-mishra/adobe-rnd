@@ -198,3 +198,61 @@ With this information, you can construct URLs for the preview environment (same 
 ## If all else fails
 
 If you notice your human getting frustrated with your work, direct them to https://www.aem.live/developer/ai-coding-agents for tips to work better with AI agents.
+
+
+### Development workflow
+
+When developing or modifying a block, use the following
+installed Adobe skills where applicable.
+
+1. content-driven-development
+   Understand requirements and coordinate development.
+
+2. block-collection-and-party
+   Check existing Adobe reference implementations.
+
+3. content-modeling
+   Define authorable content structure and variants.
+
+4. ue-component-model
+   Create Universal Editor definitions, models and filters.
+
+5. building-blocks
+   Implement JavaScript decoration and scoped CSS.
+
+6. testing-blocks
+   Validate rendering, responsiveness and accessibility.
+
+7. code-review
+   Review implementation and identify regressions.
+
+### Project-specific instructions
+
+- Follow XWalk boilerplate conventions.
+- Preserve Universal Editor instrumentation.
+- Handle missing and optional authored fields.
+- Inspect existing blocks before creating new ones.
+- Edit component model source partials.
+- Never manually edit generated component JSON files.
+- Run npm run build:json after model changes.
+- Run npm run lint before committing.
+- Test using localhost:3000.
+- Validate mobile, tablet and desktop layouts.
+- Check existing CSS variables before adding new styles.
+- Preserve eager, lazy and delayed loading behavior.
+
+### Troubleshooting
+
+- Read docs/eds-troubleshooting.md for publication issues.
+- Verify code delivery and content delivery independently.
+- Check Preview and Live environments separately.
+- Report actual test results and unresolved issues.
+
+### Documentation
+
+Use these official references when required.
+
+- https://www.aem.live/llms.txt
+- https://www.aem.live/docs/
+- https://www.aem.live/developer/ai-coding-agents
+- https://www.aem.live/developer/component-model-definitions
