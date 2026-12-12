@@ -1,8 +1,0 @@
-{
-  "consent": {
-    "mode": "deny"
-  },
-  "api": {
-    "engine": "optimizely"
-  }
-}

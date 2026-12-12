@@ -1,9 +1,0 @@
-{
-  "consent": {
-    "mode": "deny"
-  },
-  "api": {
-    "endpoint": "/pzn/decide",
-    "sendWithoutConsent": true
-  }
-}
