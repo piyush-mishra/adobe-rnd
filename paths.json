@@ -1,0 +1,13 @@
+{
+  "paths": {
+    "mappings": [
+      "/content/Eaton/:/",
+      "/content/dam/Eaton/:/assets/"
+    ],
+    "includes": [
+      "/content/Eaton/",
+      "/content/dam/Eaton/"
+    ],
+    "excludes": []
+  }
+}
