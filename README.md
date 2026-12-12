@@ -29,3 +29,24 @@ npm i
 ```sh
 npm run lint
 ```
+
+adobe-rnd/
+├── blocks/
+├── scripts/
+├── styles/
+├── models/
+├── docs/
+│   ├── eds-troubleshooting.md
+│   ├── eds-architecture.md       (future)
+│   ├── universal-editor.md       (future)
+│   ├── custom-blocks.md          (future)
+│   └── deployment.md            (future)
+├── fstab.yaml
+├── paths.json
+├── xwalk.json
+└── README.md
+
+
+Environments
+- Preview Environment - (https://main--adobe-rnd--piyush-mishra.aem.page/)
+- Live Environment - (https://main--adobe-rnd--piyush-mishra.aem.live/)
