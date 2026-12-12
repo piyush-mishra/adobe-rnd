@@ -1,7 +1,13 @@
 {
-  "mappings": [
-    "/content/pk-xwalk-eds/:/",
-    "/content/pk-xwalk-eds/metadata:/metadata.json",
-    "/content/pk-xwalk-eds/configuration:/.helix/config.json"
-  ]
+  "paths": {
+    "mappings": [
+      "/content/Eaton/:/",
+      "/content/dam/Eaton/:/assets/"
+    ],
+    "includes": [
+      "/content/Eaton/",
+      "/content/dam/Eaton/"
+    ],
+    "excludes": []
+  }
 }
